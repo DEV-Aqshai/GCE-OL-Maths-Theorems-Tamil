@@ -61,9 +61,9 @@ export function createShortPlayer(video,{onComplete=()=>{},onSceneChange=()=>{}}
   speechWatchdog=setTimeout(()=>{
    if(token!==voiceToken||speechDone)return;
    if(remoteAudio){remoteAudio.pause();remoteAudio=null;}
-   if('speechSynthesis'in window)window.speechSynthesis.cancel();
-   speechDone=true;setStatus('குரல் நேரம் முடிந்தது. ஒலி பொத்தானை அணைத்து மீண்டும் இயக்கிப் பாருங்கள்.');
-  },Math.max(30000,(duration||5)*7000));
+   setStatus('இணையக் குரல் தாமதமாகிறது; சாதனக் குரலுக்கு மாறுகிறது…');
+   browserFallback(text,token);
+  },Math.max(18000,(duration||5)*4500));
  }
  function render(){const s=scenes[index];if(!s)return;stopSpeech();content.replaceChildren();const v=visual(s);if(s.title_ta){const h=document.createElement('h2');h.textContent=s.title_ta;content.append(h);}if(s.text_ta){const p=document.createElement('p');p.textContent=s.text_ta;content.append(p);}if(v.childNodes.length)content.append(v);$('#stage-kicker').textContent=s.kicker_ta||'கணிதம் · குறும் பாடம்';$('#stage-caption').textContent=s.caption_ta||s.narration_ta||'';$('#stage-number').textContent=String(index+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');elapsed=0;$('#stage-timer').textContent='00:00';fill.style.width=((scenes.slice(0,index).reduce((a,x)=>a+(x.duration||5),0)/total)*100)+'%';$('#play-pause').textContent='Ⅱ';effect(index===0);onSceneChange(index);speak(s.narration_ta||s.caption_ta||'',s.duration||5);}
  function next(){if(index<scenes.length-1){index++;render();}else{playing=false;$('#play-pause').textContent='▶';fill.style.width='100%';onComplete();}}
