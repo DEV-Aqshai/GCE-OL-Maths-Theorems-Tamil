@@ -18,42 +18,13 @@ function showView(view){state.view=view;if(view!=='shorts')state.unitFilter=null
 
 function persistLikes(){localStorage.setItem('maths-liked',JSON.stringify([...state.liked]));}
 function openReels(start){
- const track=$('#reels-track');track.replaceChildren();
- const items=visibleLessons();if(!items.length)return;
- const startIndex=Math.max(0,items.findIndex(x=>x.id===start.id));state.reelIndex=startIndex;
- items.forEach((v,i)=>{
-  const slide=document.createElement('article');slide.className='reel-slide';slide.dataset.index=i;
-  const art=document.createElement('div');art.className='reel-art';
-  const symbol=document.createElement('div');symbol.className='reel-symbol';symbol.textContent=(v.title_ta||'∑').match(/[√∠π∞∑]/)?.[0]||'∑';
-  const unit=document.createElement('div');unit.className='reel-unit';unit.textContent='தரம் '+v.grade+' · '+v.unit_ta;
-  const title=document.createElement('h2');title.className='reel-title';title.textContent=v.title_ta;
-  const desc=document.createElement('p');desc.className='reel-description';desc.textContent=v.description_ta||'குறும் கணிதப் பாடம்';
-  art.append(symbol,unit,title,desc);
-  const actions=document.createElement('div');actions.className='reel-actions';
-  const like=document.createElement('button');like.className='reel-action'+(state.liked.has(v.id)?' liked':'');like.textContent=state.liked.has(v.id)?'♥':'♡';like.setAttribute('aria-label','விருப்பம்');
-  const likeLabel=document.createElement('span');likeLabel.className='reel-action-label';likeLabel.textContent='விருப்பம்';
-  like.addEventListener('click',()=>{state.liked.has(v.id)?state.liked.delete(v.id):state.liked.add(v.id);persistLikes();like.classList.toggle('liked',state.liked.has(v.id));like.textContent=state.liked.has(v.id)?'♥':'♡';});
-  const save=document.createElement('button');save.className='reel-action';save.textContent=state.saved.has(v.id)?'🔖':'♧';save.setAttribute('aria-label','சேமி');
-  const saveLabel=document.createElement('span');saveLabel.className='reel-action-label';saveLabel.textContent='சேமி';
-  save.addEventListener('click',()=>{state.saved.has(v.id)?state.saved.delete(v.id):state.saved.add(v.id);persist();save.textContent=state.saved.has(v.id)?'🔖':'♧';});
-  actions.append(like,likeLabel,save,saveLabel);
-  const footer=document.createElement('div');footer.className='reel-footer';
-  const meta=document.createElement('div');meta.className='reel-meta';meta.textContent='கணிதம் · '+(v.duration_seconds||45)+' வினாடிகள்';
-  const note=document.createElement('p');note.textContent=v.verification_status==='VERIFIED'?'ஆதாரம் சரிபார்க்கப்பட்டது':'இந்தப் பாடத்தின் மூல ஆதாரச் சரிபார்ப்பு நிலுவையில் உள்ளது.';
-  const play=document.createElement('button');play.className='reel-play';play.textContent='பாடத்தை இயக்கு ▶';play.addEventListener('click',()=>openLesson(v));
-  footer.append(meta,note,play);
-  let lastTap=0;
-  slide.addEventListener('pointerup',e=>{if(e.target.closest('button'))return;const now=Date.now();if(now-lastTap<320){if(!state.liked.has(v.id)){state.liked.add(v.id);persistLikes();like.classList.add('liked');like.textContent='♥';}}lastTap=now;});
-  slide.append(art,actions,footer);track.append(slide);
- });
- $('#reels-dialog').showModal();
- track.scrollTop=track.children[startIndex].offsetTop;
- $('#reels-position').textContent=(startIndex+1)+' / '+items.length;
- const update=()=>{const idx=Math.round(track.scrollTop/track.clientHeight);state.reelIndex=idx;$('#reels-position').textContent=(idx+1)+' / '+items.length;};
- track.onscroll=update;
+ const items=visibleLessons();
+ if(!items.length)return;
+ // Enter the lesson player directly; the player itself is the vertical, snap-like feed.
+ openLesson(start,items);
 }
 
-function openLesson(v,list=visibleLessons()){state.feedLessons=list;state.activeIndex=Math.max(0,list.findIndex(x=>x.id===v.id));state.activeLesson=v;$('#player-grade').textContent='தரம் '+v.grade;$('#player-unit').textContent=v.unit_ta;$('#player-title').textContent=v.title_ta;$('#player-description').textContent=v.description_ta||'';$('#player-source').textContent=v.source_label||'மூலப் பாடநூல் சரிபார்ப்பு நிலுவையில் உள்ளது.';$('#player-save').textContent=state.saved.has(v.id)?'♥':'♡';$('#feed-save').textContent=state.saved.has(v.id)?'♥':'▱';$('#like-button').classList.toggle('liked',state.liked.has(v.id));$('#like-button').firstChild.textContent=state.liked.has(v.id)?'♥':'♡';$('#like-count').textContent=state.liked.has(v.id)?'1':'0';if(state.player)state.player.destroy();state.player=createShortPlayer(v,{onComplete:()=>{state.learned.add(v.id);persist();},onSceneChange:()=>{}});$('#lesson-dialog').showModal();}
+function openLesson(v,list=visibleLessons()){state.feedLessons=list;state.activeIndex=Math.max(0,list.findIndex(x=>x.id===v.id));state.activeLesson=v;$('#player-grade').textContent='தரம் '+v.grade;$('#player-unit').textContent=v.unit_ta;$('#player-title').textContent=v.title_ta;$('#player-description').textContent=v.description_ta||'';$('#player-source').textContent=v.source_label||'மூலப் பாடநூல் சரிபார்ப்பு நிலுவையில் உள்ளது.';$('#player-save').textContent=state.saved.has(v.id)?'♥':'♡';$('#feed-save').textContent=state.saved.has(v.id)?'♥':'▱';$('#like-button').classList.toggle('liked',state.liked.has(v.id));$('#like-button').firstChild.textContent=state.liked.has(v.id)?'♥':'♡';$('#like-count').textContent=state.liked.has(v.id)?'1':'0';if(state.player)state.player.destroy();if(!$('#lesson-dialog').open)$('#lesson-dialog').showModal();state.player=createShortPlayer(v,{onComplete:()=>{state.learned.add(v.id);persist();},onSceneChange:()=>{}});}
 function toggleLike(){const id=state.activeLesson?.id;if(!id)return;state.liked.has(id)?state.liked.delete(id):state.liked.add(id);persist();const liked=state.liked.has(id);$('#like-button').classList.toggle('liked',liked);$('#like-button').firstChild.textContent=liked?'♥':'♡';$('#like-count').textContent=liked?'1':'0';if(liked){const burst=$('#like-burst');burst.classList.remove('show');void burst.offsetWidth;burst.classList.add('show');}}
 function toggleSave(){const id=state.activeLesson?.id;if(!id)return;state.saved.has(id)?state.saved.delete(id):state.saved.add(id);persist();$('#player-save').textContent=state.saved.has(id)?'♥':'♡';$('#feed-save').textContent=state.saved.has(id)?'♥':'▱';if(state.view==='saved')renderSaved();}
 function moveLesson(direction){const list=state.feedLessons||[];const next=state.activeIndex+direction;if(next<0||next>=list.length)return;openLesson(list[next],list);}
