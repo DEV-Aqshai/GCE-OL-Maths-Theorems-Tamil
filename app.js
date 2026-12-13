@@ -1,6 +1,6 @@
 import { createShortPlayer } from './src/video-engine.js';
 const $ = (s, root=document) => root.querySelector(s);
-const state = {grade:'all', view:'home', query:'', unitFilter:null, units:null, lessons:[], activeLesson:null, player:null, saved:new Set(JSON.parse(localStorage.getItem('maths-saved')||'[]')), liked:new Set(JSON.parse(localStorage.getItem('maths-liked')||'[]')), feedLessons:[], activeIndex:0, learned:new Set(JSON.parse(localStorage.getItem('maths-learned')||'[]')), liked:new Set(JSON.parse(localStorage.getItem('maths-liked')||'[]')), reelIndex:0};
+const state = {grade:'all', view:'home', query:'', unitFilter:null, units:null, lessons:[], activeLesson:null, player:null, saved:new Set(JSON.parse(localStorage.getItem('maths-saved')||'[]')), feedLessons:[], activeIndex:0, learned:new Set(JSON.parse(localStorage.getItem('maths-learned')||'[]')), liked:new Set(JSON.parse(localStorage.getItem('maths-liked')||'[]')), reelIndex:0};
 const norm = value => String(value||'').normalize('NFKC').toLocaleLowerCase();
 const persist = () => { localStorage.setItem('maths-saved',JSON.stringify([...state.saved])); localStorage.setItem('maths-liked',JSON.stringify([...state.liked])); localStorage.setItem('maths-learned',JSON.stringify([...state.learned])); updateProgress(); };
 function updateProgress(){ $('#progress-label').textContent=state.learned.size+' கற்றவை'; $('#progress-bar').style.width=Math.min(100,state.lessons.length?state.learned.size/state.lessons.length*100:0)+'%'; }
