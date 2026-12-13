@@ -1,32 +1,49 @@
-# கணிதம் — Sri Lankan GCE O/L Mathematics
+# கணிதம் — GCE O/L Tamil Shorts Learning Platform
 
-Mobile-first Tamil / English / Tanglish learning cards for Grade 10–11. Static HTML/CSS/JS; deploy directly to Vercel.
+A mobile-first, Tamil-medium Sri Lankan GCE O/L mathematics learning platform built with HTML5, CSS and vanilla JavaScript.
 
-## Deploy
-Import this repository into Vercel. Framework preset: Other. Build command: none. Output directory: `.`.
+## Product direction
+A structured short-video learning experience: units → multiple short lessons per unit → scene-based theorem explanations, mathematical visuals and Tamil narration when a Tamil browser voice is available.
 
 ## Run locally
-Run `python -m http.server 8000` and open http://localhost:8000.
+```bash
+python -m http.server 8000
+```
+Open http://localhost:8000.
+
+## Deploy to Vercel
+Import this repository. Framework preset: Other. Build command: none. Output directory: `.`.
 
 ## Current implementation
-- Responsive, vertically scrollable short-card interface.
-- Grade 10 / Grade 11 filters, search, saved cards, learned progress and dark mode.
-- Search reads Tamil, English and Tanglish aliases/keywords; transliteration coverage depends on each record's aliases.
-- Offline shell caching on HTTPS/localhost.
-- `data/units.json` maps the 32 Grade 10 and 25 Grade 11 chapter headings currently identified from course/textbook listings.
-- `data/theorems.json` currently contains three Grade 11 Real Numbers candidate properties. All three are `NEEDS_REVIEW`, not verified.
+- Swiss/editorial visual language using Persian Navy (#172B4D), Warm Ivory (#F4F1E8), and Vermilion (#E66B45).
+- Grade 10 and Grade 11 unit directory (57 unit headings currently present in `data/units.json`).
+- Unit-based short lesson feed.
+- Portrait 9:14 lesson player with scene sequencing, timeline, pause/resume, previous/next, playback speed and optional Tamil SpeechSynthesis.
+- JSON-driven visual scenes (text, equation, number and SVG diagrams).
+- Bookmarks, learned progress, theme preference and offline shell caching.
+- No backend or AI API required for existing lessons.
 
-## Content status — important
-The current three records were derived from an English-medium Grade 11 Chapter 1 PDF linked through e-Thaksalawa, then translated into Tamil as candidates. They still require cross-checking against the exact Tamil-medium student textbook edition and its page numbering. The unit list is not proof that all theorems have been collected. Do not treat this repository as a complete theorem library yet.
+## Content integrity — read before claiming completion
+The repository currently contains 57 unit headings but only three candidate lessons, all for Grade 11 Unit 1 (Real Numbers). All three remain `NEEDS_REVIEW`. They were adapted from an English-medium e-Thaksalawa chapter PDF and have not yet been cross-checked against the exact Tamil-medium student textbook edition.
 
-## Research references
-- Grade 10 Tamil e-Thaksalawa course: https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=13204&lang=ta_lk
-- Grade 11 Tamil e-Thaksalawa course: https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=12773&lang=ta_lk
-- NIE essential learning concepts: https://nie.lk/pdffiles/other/eGr10OM%20ELC.pdf
-- Grade 11 Chapter 1 PDF currently used for candidate properties (English medium): https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf
+This release is a working platform foundation, NOT a complete theorem/video collection. The other 56 units do not yet have source-verified videos. The app deliberately displays missing content as pending instead of generating invented theorem lessons.
 
-## Verification standard
-Every theorem/property needs the exact source textbook edition, chapter and page, accurate Tamil statement, proof/derivation where applicable, English and Tanglish search aliases, diagram/video scene and review status. Only source-cross-checked records can be marked `VERIFIED`.
+## Content workflow
+1. Obtain the official Grade 10 and Grade 11 Tamil-medium textbooks and relevant teacher guides.
+2. Inventory each unit and every theorem/property/result.
+3. Create multiple short JSON lessons per unit where a theorem needs separate statement, diagram, proof, worked-example or recap videos.
+4. Attach exact textbook edition, chapter and page references.
+5. Have each Tamil statement, proof and diagram reviewed.
+6. Change a lesson to `VERIFIED` only after source cross-checking.
+7. Run the coverage audit before reporting completion.
 
-## Engagement design principle
-Use short explanations, meaningful progress feedback, optional review prompts and small knowledge checks. Avoid manipulative infinite loops, shame-based streaks, or pressure notifications; the goal is sustained understanding, not compulsive scrolling.
+## Data
+- `data/units.json`: chapter/unit map.
+- `data/shorts.json`: short-video lesson JSON.
+- `data/coverage.json`: honest current coverage state.
+
+## Accessibility and reliability
+- Keyboard-operable lesson cards and player controls.
+- Reduced-motion support.
+- Tamil narration is optional and requires a Tamil voice installed in the browser/OS; captions remain available.
+- No MP4 export is claimed by this version. The player is an in-browser JSON-driven lesson renderer.
