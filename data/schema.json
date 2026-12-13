@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "grade",
+      "unit_id",
+      "title_ta",
+      "category",
+      "verification_status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "grade": {
+        "enum": [
+          10,
+          11
+        ]
+      },
+      "unit_id": {
+        "type": "string"
+      },
+      "title_ta": {
+        "type": "string"
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_tanglish": {
+        "type": "string"
+      },
+      "category": {
+        "enum": [
+          "theorem",
+          "property",
+          "formula",
+          "identity",
+          "definition",
+          "construction"
+        ]
+      },
+      "statement_ta": {
+        "type": "string"
+      },
+      "steps_ta": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "keywords": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "verification_status": {
+        "enum": [
+          "VERIFIED",
+          "NEEDS_REVIEW",
+          "DRAFT"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "document",
+            "page"
+          ],
+          "properties": {
+            "document": {
+              "type": "string"
+            },
+            "page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}
