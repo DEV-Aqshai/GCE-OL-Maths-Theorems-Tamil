@@ -3,7 +3,7 @@
 A mobile-first, Tamil-medium Sri Lankan GCE O/L mathematics learning platform built with HTML5, CSS and vanilla JavaScript.
 
 ## Product direction
-A structured short-video learning experience: units → multiple short lessons per unit → scene-based theorem explanations, mathematical visuals and Tamil narration when a Tamil browser voice is available.
+A structured short-video learning experience: units → multiple short lessons per unit → scene-based theorem explanations, mathematical visuals and Tamil narration. The player attempts online Tamil speech first and falls back to a device voice when available.
 
 ## Run locally
 ```bash
@@ -37,6 +37,11 @@ This release is a working platform foundation, NOT a complete theorem/video coll
 5. Have each Tamil statement, proof and diagram reviewed.
 6. Change a lesson to `VERIFIED` only after source cross-checking.
 7. Run the coverage audit before reporting completion.
+
+## Audio reliability
+- Online Tamil narration is attempted first in short text chunks; if the online speech endpoint fails, the player tries the browser's installed Tamil voice.
+- The online speech endpoint is an unofficial third-party endpoint and may be rate-limited or unavailable. A production-grade guaranteed voice requires a supported TTS provider and server-side credentials.
+- The player displays narration status and does not claim device voice support is guaranteed.
 
 ## Data
 - `data/units.json`: chapter/unit map.
