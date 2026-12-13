@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SRC-G10-COURSE",
+    "title": "e-Thaksalawa Mathematics Grade 10 course outline",
+    "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=13204&lang=ta_lk",
+    "scope": "Chapter inventory only",
+    "medium": "Tamil",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "SRC-G11-COURSE",
+    "title": "e-Thaksalawa Mathematics Grade 11 course outline",
+    "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=12773&lang=ta_lk",
+    "scope": "Chapter inventory only",
+    "medium": "Tamil",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "SRC-G11-CH01",
+    "title": "Grade 11 Mathematics Chapter 1: Real Numbers",
+    "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf",
+    "scope": "English-medium chapter PDF; used only for three translated candidate properties, pending Tamil textbook cross-check",
+    "medium": "English",
+    "accessed": "2026-12-13"
+  }
+]
