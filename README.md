@@ -18,7 +18,8 @@ Import this repository. Framework preset: Other. Build command: none. Output dir
 - Swiss/editorial visual language using Persian Navy (#172B4D), Warm Ivory (#F4F1E8), and Vermilion (#E66B45).
 - Grade 10 and Grade 11 unit directory (57 unit headings currently present in `data/units.json`); Grade 11 unit titles cross-checked against the official Tamil e-Thaksalawa course page.
 - Unit-based short lesson feed.
-- Portrait 9:14 lesson player with scene sequencing, timeline, pause/resume, previous/next, playback speed and optional Tamil SpeechSynthesis.
+- Full-screen, vertical snap-scrolling lesson feed with mobile swipe navigation, double-tap likes, bookmarks and per-lesson playback.
+- Portrait lesson player with scene sequencing, timeline, pause/resume, previous/next and playback speed.
 - JSON-driven visual scenes (text, equation, number and SVG diagrams).
 - Bookmarks, learned progress, theme preference and offline shell caching.
 - No backend or AI API required for existing lessons.
@@ -45,13 +46,13 @@ This release is a working platform foundation, NOT a complete theorem/video coll
 ## Accessibility and reliability
 - Keyboard-operable lesson cards and player controls.
 - Reduced-motion support.
-- Tamil narration is optional and requires a Tamil voice installed in the browser/OS; captions remain available.
+- Tamil narration attempts online Tamil audio first, then falls back to the device SpeechSynthesis voice; internet access is required for the online voice. Captions remain available.
 - No MP4 export is claimed by this version. The player is an in-browser JSON-driven lesson renderer.
 
 
 ## Audio and narration
-- Tamil voice-over uses the browser SpeechSynthesis API. The player prefers an installed Tamil voice and requests the Tamil (India) locale as a fallback if none is listed.
-- Scene progression waits for both the minimum scene duration and the narration's end event, so the next visual does not cut off a longer voice-over.
-- Pause/resume controls the voice-over. The speaker/mute button controls both narration and sound effects.
+- The player now attempts a Tamil online voice first, so a locally installed Tamil speech pack is not required for the primary path. This requires an internet connection and depends on the external TTS endpoint being reachable.
+- If the online voice cannot be loaded or played, the player falls back to the browser SpeechSynthesis API using an installed Tamil voice when available.
+- Scene progression waits for the narration end event (or a watchdog timeout), pause/resume controls both audio paths, and the speaker button mutes narration and sound effects.
 - Short transition tones are synthesized with the Web Audio API; no external sound files are required.
-- Actual Tamil voice quality and availability depend on the browser and operating-system speech voices. If no Tamil voice is installed, the browser may use a default voice that pronounces Tamil poorly.
+- External TTS availability is not guaranteed, and the implementation still needs real-device verification after deployment.
