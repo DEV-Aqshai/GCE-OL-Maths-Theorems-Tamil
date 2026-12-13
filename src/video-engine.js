@@ -46,8 +46,7 @@ export function createShortPlayer(video,{onComplete=()=>{},onSceneChange=()=>{}}
   if(token!==voiceToken||destroyed||!soundOn)return;
   if(chunkIndex>=chunkQueue.length){speechDone=true;remoteAudio=null;clearWatchdog();setStatus('');return;}
   const part=chunkQueue[chunkIndex++];
-  const params=new URLSearchParams({ie:'UTF-8',client:'tw-ob',tl:'ta',q:part});
-  const audio=new Audio('https://translate.google.com/translate_tts?'+params.toString());
+  const audio=new Audio('/api/tts?text='+encodeURIComponent(part));
   audio.preload='auto';audio.playsInline=true;audio.playbackRate=speed;remoteAudio=audio;
   const fallback=()=>{if(token!==voiceToken||remoteAudio!==audio)return;clearTimeout(remoteFallbackTimer);remoteFallbackTimer=null;audio.onended=null;audio.onerror=null;audio.pause();remoteAudio=null;setStatus('இணையக் குரல் கிடைக்கவில்லை; சாதனக் குரலை முயற்சிக்கிறது…');browserFallback(text,token);};
   audio.onplaying=()=>{if(token!==voiceToken)return;if(remoteFallbackTimer){clearTimeout(remoteFallbackTimer);remoteFallbackTimer=null;}setStatus('தமிழ் குரல் இயங்குகிறது');};
