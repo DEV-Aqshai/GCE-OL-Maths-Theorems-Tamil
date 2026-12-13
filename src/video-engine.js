@@ -19,8 +19,10 @@ export function createShortPlayer(video,{onComplete=()=>{},onSceneChange=()=>{}}
  function chunks(text,max=150){const words=String(text).split(/\s+/);const out=[];let part='';for(const word of words){if(!word)continue;const next=part?part+' '+word:word;if(next.length>max&&part){out.push(part);part=word;}else part=next;}if(part)out.push(part);return out;}
  function browserFallback(text,token){
   if(token!==voiceToken||destroyed||!soundOn)return;
+  clearWatchdog();
   const synth=window.speechSynthesis;
   if(!synth||!window.SpeechSynthesisUtterance){speechDone=true;setStatus('இந்தச் சாதனத்தில் பேச்சு வசதி இல்லை.');clearWatchdog();return;}
+  speechWatchdog=setTimeout(()=>{if(token!==voiceToken||speechDone)return;try{synth.cancel();}catch{}speechDone=true;setStatus('சாதனக் குரல் பதிலளிக்கவில்லை.');},30000);
   if(remoteAudio){remoteAudio.pause();remoteAudio=null;}
   const parts=chunks(text,105);let partIndex=0;
   const speakPart=()=>{
