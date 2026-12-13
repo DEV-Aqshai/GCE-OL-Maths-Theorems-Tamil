@@ -1,25 +1,33 @@
 [
   {
-    "id": "SRC-G10-COURSE",
-    "title": "e-Thaksalawa Mathematics Grade 10 course outline",
+    "id": "SRC-G10-COURSE-TA",
+    "title": "e-Thaksalawa Mathematics Grade 10 Tamil course",
     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=13204&lang=ta_lk",
-    "scope": "Chapter inventory only",
+    "scope": "Tamil-medium unit inventory; chapter and theorem inventory still requires textbook-level audit",
     "medium": "Tamil",
     "accessed": "2026-12-13"
   },
   {
-    "id": "SRC-G11-COURSE",
-    "title": "e-Thaksalawa Mathematics Grade 11 course outline",
-    "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=12773&lang=ta_lk",
-    "scope": "Chapter inventory only",
+    "id": "SRC-G11-COURSE-TA",
+    "title": "e-Thaksalawa Mathematics Grade 11 Tamil course",
+    "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=200",
+    "scope": "Tamil-medium unit inventory and lesson-resource index; 25 numbered units",
     "medium": "Tamil",
     "accessed": "2026-12-13"
   },
   {
-    "id": "SRC-G11-CH01",
-    "title": "Grade 11 Mathematics Chapter 1: Real Numbers",
+    "id": "SRC-G11-TEACHER-GUIDE-TA",
+    "title": "Grade 11 Mathematics Tamil Teacher Guide, National Institute of Education",
+    "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/10984/mod_resource/content/2/tg11_mat_tim.pdf",
+    "scope": "Tamil learning outcomes and teacher guidance; use as a secondary cross-check, not a replacement for the student textbook",
+    "medium": "Tamil",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "SRC-G11-CH01-EN",
+    "title": "Grade 11 Mathematics Chapter 1: Real Numbers (English-medium chapter PDF)",
     "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf",
-    "scope": "English-medium chapter PDF; used only for three translated candidate properties, pending Tamil textbook cross-check",
+    "scope": "Used only for three candidate properties; Tamil statement and page references must be checked against the Tamil-medium student textbook before verification",
     "medium": "English",
     "accessed": "2026-12-13"
   }

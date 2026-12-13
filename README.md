@@ -16,7 +16,7 @@ Import this repository. Framework preset: Other. Build command: none. Output dir
 
 ## Current implementation
 - Swiss/editorial visual language using Persian Navy (#172B4D), Warm Ivory (#F4F1E8), and Vermilion (#E66B45).
-- Grade 10 and Grade 11 unit directory (57 unit headings currently present in `data/units.json`).
+- Grade 10 and Grade 11 unit directory (57 unit headings currently present in `data/units.json`); Grade 11 unit titles cross-checked against the official Tamil e-Thaksalawa course page.
 - Unit-based short lesson feed.
 - Portrait 9:14 lesson player with scene sequencing, timeline, pause/resume, previous/next, playback speed and optional Tamil SpeechSynthesis.
 - JSON-driven visual scenes (text, equation, number and SVG diagrams).
@@ -24,11 +24,11 @@ Import this repository. Framework preset: Other. Build command: none. Output dir
 - No backend or AI API required for existing lessons.
 
 ## Content integrity — read before claiming completion
-The repository currently contains 57 unit headings but only three candidate lessons, all for Grade 11 Unit 1 (Real Numbers). All three remain `NEEDS_REVIEW`. They were adapted from an English-medium e-Thaksalawa chapter PDF and have not yet been cross-checked against the exact Tamil-medium student textbook edition.
+The repository currently contains 57 unit headings but only three candidate lessons, all for Grade 11 Unit 1 (Real Numbers). All three remain `NEEDS_REVIEW`. They were adapted from an English-medium e-Thaksalawa chapter PDF and have not yet been cross-checked against the exact Tamil-medium student textbook edition. The official Tamil Grade 11 course and NIE Tamil teacher guide are now recorded in `data/sources.json` as the next cross-check sources.
 
 This release is a working platform foundation, NOT a complete theorem/video collection. The other 56 units do not yet have source-verified videos. The app deliberately displays missing content as pending instead of generating invented theorem lessons.
 
-## Content workflow
+## Research references\n- Grade 11 Tamil-medium e-Thaksalawa course: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=200\n- Grade 11 Tamil teacher guide (NIE): https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/10984/mod_resource/content/2/tg11_mat_tim.pdf\n- Grade 11 English chapter PDF currently used only for candidate lesson drafts: https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf\n\n## Content workflow
 1. Obtain the official Grade 10 and Grade 11 Tamil-medium textbooks and relevant teacher guides.
 2. Inventory each unit and every theorem/property/result.
 3. Create multiple short JSON lessons per unit where a theorem needs separate statement, diagram, proof, worked-example or recap videos.
