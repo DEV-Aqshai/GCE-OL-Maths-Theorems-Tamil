@@ -139,6 +139,26 @@
       "id": "G10-U28",
       "title_en": "Constructions",
       "title_ta": "வடிவமைப்புகள்"
+    },
+    {
+      "id": "G10-U29",
+      "title_en": "Surface Area and Volume",
+      "title_ta": "பரப்பளவும் கனவளவும்"
+    },
+    {
+      "id": "G10-U30",
+      "title_en": "Probability",
+      "title_ta": "நிகழ்தகவு"
+    },
+    {
+      "id": "G10-U31",
+      "title_en": "Angles in a Circle",
+      "title_ta": "வட்டத்திலுள்ள கோணங்கள்"
+    },
+    {
+      "id": "G10-U32",
+      "title_en": "Scale Diagrams",
+      "title_ta": "அளவுத்திட்ட வரைபடங்கள்"
     }
   ],
   "grade11": [
@@ -268,5 +288,5 @@
       "title_ta": "நிகழ்தகவு"
     }
   ],
-  "note": "Chapter map from e-Thaksalawa Grade 10/11 course listings and Grade 11 textbook contents. This is not a theorem inventory; Tamil labels and edition/page references require textbook verification."
+  "note": "Grade 10 chapter list includes 32 chapters from e-Thaksalawa's course outline. Grade 11 chapter sequence includes 25 chapters, cross-checked against the e-Thaksalawa course and textbook contents extract. Tamil translations are working labels and require textbook page verification. This is a chapter map, not a theorem inventory."
 }
