@@ -47,3 +47,11 @@ This release is a working platform foundation, NOT a complete theorem/video coll
 - Reduced-motion support.
 - Tamil narration is optional and requires a Tamil voice installed in the browser/OS; captions remain available.
 - No MP4 export is claimed by this version. The player is an in-browser JSON-driven lesson renderer.
+
+
+## Audio and narration
+- Tamil voice-over uses the browser SpeechSynthesis API. The player prefers an installed Tamil voice and requests the Tamil (India) locale as a fallback if none is listed.
+- Scene progression waits for both the minimum scene duration and the narration's end event, so the next visual does not cut off a longer voice-over.
+- Pause/resume controls the voice-over. The speaker/mute button controls both narration and sound effects.
+- Short transition tones are synthesized with the Web Audio API; no external sound files are required.
+- Actual Tamil voice quality and availability depend on the browser and operating-system speech voices. If no Tamil voice is installed, the browser may use a default voice that pronounces Tamil poorly.
