@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "id": "G11-U01-PROP-001",
+    "grade": 11,
+    "unit_id": "G11-U01",
+    "unit_ta": "மெய்யெண்கள்",
+    "title_ta": "ஒவ்வொரு விகிதமுறு எண்ணும்",
+    "title_en": "Decimal form of rational numbers",
+    "title_tanglish": "vigitamuru enn decimal",
+    "category": "property",
+    "type_label": "எண் பண்பு",
+    "statement_ta": "ஒவ்வொரு விகிதமுறு எண்ணையும் முடிவுறும் தசமமாகவோ அல்லது மீளும் தசமமாகவோ எழுதலாம்.",
+    "steps_ta": [
+      "விகிதமுறு எண் a/b என்ற வடிவில் எழுதப்படும்; இங்கு a, b முழுஎண்கள் மற்றும் b ≠ 0.",
+      "அதன் தசம விரிவாக்கம் ஒரு கட்டத்தில் முடிவடையலாம் அல்லது இலக்கங்கள் மீண்டும் வரலாம்."
+    ],
+    "keywords": [
+      "விகிதமுறு எண்",
+      "தசம விரிவாக்கம்",
+      "rational number",
+      "terminating decimal",
+      "recurring decimal",
+      "vigitamuru",
+      "dasamam"
+    ],
+    "verification_status": "NEEDS_REVIEW",
+    "source_label": "Grade 11 textbook chapter 1 · English-medium e-Thaksalawa chapter PDF · printed p.6; Tamil translation pending textbook cross-check",
+    "sources": [
+      {
+        "document": "e-Thaksalawa Grade 11 Mathematics, Chapter 1: Real Numbers (chapter PDF)",
+        "page": 6,
+        "verified": false,
+        "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf"
+      }
+    ]
+  },
+  {
+    "id": "G11-U01-PROP-002",
+    "grade": 11,
+    "unit_id": "G11-U01",
+    "unit_ta": "மெய்யெண்கள்",
+    "title_ta": "விகிதமுறா எண்களின் தசம விரிவாக்கம்",
+    "title_en": "Decimal form of irrational numbers",
+    "title_tanglish": "vigitamura en decimal virivaakkam",
+    "category": "property",
+    "type_label": "எண் பண்பு",
+    "statement_ta": "விகிதமுறா எண்ணின் தசம விரிவாக்கத்தில் எந்த இலக்கக் குழுவும் தொடர்ச்சியாக மீளாது.",
+    "steps_ta": [
+      "விகிதமுறா எண் முடிவுறாத தசம விரிவாக்கத்தைக் கொண்டிருக்கும்.",
+      "அந்த விரிவாக்கத்தில் ஒரே இலக்கக் குழு மீண்டும் மீண்டும் வராது."
+    ],
+    "keywords": [
+      "விகிதமுறா எண்",
+      "மீளாத தசமம்",
+      "irrational number",
+      "non recurring decimal",
+      "vigitamura"
+    ],
+    "verification_status": "NEEDS_REVIEW",
+    "source_label": "Grade 11 textbook chapter 1 · English-medium e-Thaksalawa chapter PDF · printed p.7; Tamil translation pending textbook cross-check",
+    "sources": [
+      {
+        "document": "e-Thaksalawa Grade 11 Mathematics, Chapter 1: Real Numbers (chapter PDF)",
+        "page": 7,
+        "verified": false,
+        "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf"
+      }
+    ]
+  },
+  {
+    "id": "G11-U01-PROP-003",
+    "grade": 11,
+    "unit_id": "G11-U01",
+    "unit_ta": "மெய்யெண்கள்",
+    "title_ta": "முழுவர்க்கமல்லாத முழுஎண்ணின் வர்க்கமூலம்",
+    "title_en": "Square roots of non-perfect squares",
+    "title_tanglish": "muzhuvarkkam allaatha en vargamoolam",
+    "category": "property",
+    "type_label": "எண் பண்பு",
+    "statement_ta": "முழுவர்க்கமல்லாத நேர்ம முழுஎண்ணின் வர்க்கமூலம் விகிதமுறா எண்ணாகும்.",
+    "steps_ta": [
+      "ஒரு நேர்ம முழுஎண் முழுவர்க்கமாக இல்லாவிட்டால் அதன் நேர்ம வர்க்கமூலம் முழுஎண்ணாகாது.",
+      "அத்தகைய வர்க்கமூலம் விகிதமுறா எண்ணாகும்."
+    ],
+    "keywords": [
+      "முழுவர்க்கம்",
+      "வர்க்கமூலம்",
+      "விகிதமுறா எண்",
+      "perfect square",
+      "square root",
+      "irrational"
+    ],
+    "verification_status": "NEEDS_REVIEW",
+    "source_label": "Grade 11 textbook chapter 1 · English-medium e-Thaksalawa chapter PDF · printed p.5; Tamil translation pending textbook cross-check",
+    "sources": [
+      {
+        "document": "e-Thaksalawa Grade 11 Mathematics, Chapter 1: Real Numbers (chapter PDF)",
+        "page": 5,
+        "verified": false,
+        "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/42619/mod_resource/content/2/chap%201.pdf"
+      }
+    ]
+  }
+]
