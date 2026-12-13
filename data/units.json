@@ -1,0 +1,272 @@
+{
+  "grade10": [
+    {
+      "id": "G10-U01",
+      "title_en": "Perimeter",
+      "title_ta": "சுற்றளவு"
+    },
+    {
+      "id": "G10-U02",
+      "title_en": "Square Root",
+      "title_ta": "வர்க்கமூலம்"
+    },
+    {
+      "id": "G10-U03",
+      "title_en": "Fractions",
+      "title_ta": "பின்னங்கள்"
+    },
+    {
+      "id": "G10-U04",
+      "title_en": "Binomial Expressions",
+      "title_ta": "ஈருறுப்புக் கோவைகள்"
+    },
+    {
+      "id": "G10-U05",
+      "title_en": "Congruence of Triangles",
+      "title_ta": "முக்கோணங்களின் சர்வசமம்"
+    },
+    {
+      "id": "G10-U06",
+      "title_en": "Area",
+      "title_ta": "பரப்பளவு"
+    },
+    {
+      "id": "G10-U07",
+      "title_en": "Factors of Quadratic Expressions",
+      "title_ta": "இருபடிக் கோவைகளின் காரணிகள்"
+    },
+    {
+      "id": "G10-U08",
+      "title_en": "Triangles I",
+      "title_ta": "முக்கோணங்கள் I"
+    },
+    {
+      "id": "G10-U09",
+      "title_en": "Triangles II",
+      "title_ta": "முக்கோணங்கள் II"
+    },
+    {
+      "id": "G10-U10",
+      "title_en": "Inverse Proportions",
+      "title_ta": "எதிர் விகிதாசாரங்கள்"
+    },
+    {
+      "id": "G10-U11",
+      "title_en": "Data Representation",
+      "title_ta": "தரவுகளின் பிரதிநிதித்துவம்"
+    },
+    {
+      "id": "G10-U12",
+      "title_en": "LCM of Algebraic Expressions",
+      "title_ta": "இயற்கணிதக் கோவைகளின் மீப்பொது மடங்கு"
+    },
+    {
+      "id": "G10-U13",
+      "title_en": "Algebraic Fractions",
+      "title_ta": "இயற்கணிதப் பின்னங்கள்"
+    },
+    {
+      "id": "G10-U14",
+      "title_en": "Percentages",
+      "title_ta": "சதவீதங்கள்"
+    },
+    {
+      "id": "G10-U15",
+      "title_en": "Equations",
+      "title_ta": "சமன்பாடுகள்"
+    },
+    {
+      "id": "G10-U16",
+      "title_en": "Parallelograms I",
+      "title_ta": "இணைகரங்கள் I"
+    },
+    {
+      "id": "G10-U17",
+      "title_en": "Parallelograms II",
+      "title_ta": "இணைகரங்கள் II"
+    },
+    {
+      "id": "G10-U18",
+      "title_en": "Sets",
+      "title_ta": "கணங்கள்"
+    },
+    {
+      "id": "G10-U19",
+      "title_en": "Logarithms I",
+      "title_ta": "மடக்கைகள் I"
+    },
+    {
+      "id": "G10-U20",
+      "title_en": "Logarithms II",
+      "title_ta": "மடக்கைகள் II"
+    },
+    {
+      "id": "G10-U21",
+      "title_en": "Graphs",
+      "title_ta": "வரைபடங்கள்"
+    },
+    {
+      "id": "G10-U22",
+      "title_en": "Rate",
+      "title_ta": "வீதம்"
+    },
+    {
+      "id": "G10-U23",
+      "title_en": "Formulae",
+      "title_ta": "சூத்திரங்கள்"
+    },
+    {
+      "id": "G10-U24",
+      "title_en": "Arithmetic Progressions",
+      "title_ta": "கூட்டுத் தொடர்கள்"
+    },
+    {
+      "id": "G10-U25",
+      "title_en": "Algebraic Inequalities",
+      "title_ta": "இயற்கணிதச் சமமின்மைகள்"
+    },
+    {
+      "id": "G10-U26",
+      "title_en": "Frequency Distribution",
+      "title_ta": "அதிர்வெண் பரம்பல்"
+    },
+    {
+      "id": "G10-U27",
+      "title_en": "Chords of Circle",
+      "title_ta": "வட்டத்தின் நாண்கள்"
+    },
+    {
+      "id": "G10-U28",
+      "title_en": "Constructions",
+      "title_ta": "வடிவமைப்புகள்"
+    }
+  ],
+  "grade11": [
+    {
+      "id": "G11-U01",
+      "title_en": "Real Numbers",
+      "title_ta": "மெய்யெண்கள்"
+    },
+    {
+      "id": "G11-U02",
+      "title_en": "Indices and Logarithms I",
+      "title_ta": "அடுக்குகளும் மடக்கைகளும் I"
+    },
+    {
+      "id": "G11-U03",
+      "title_en": "Indices and Logarithms II",
+      "title_ta": "அடுக்குகளும் மடக்கைகளும் II"
+    },
+    {
+      "id": "G11-U04",
+      "title_en": "Surface Area of Solids",
+      "title_ta": "திண்மங்களின் மேற்பரப்பளவு"
+    },
+    {
+      "id": "G11-U05",
+      "title_en": "Volume of Solids",
+      "title_ta": "திண்மங்களின் கனவளவு"
+    },
+    {
+      "id": "G11-U06",
+      "title_en": "Binomial Expressions",
+      "title_ta": "இருபதச் சொற்றொடர்கள்"
+    },
+    {
+      "id": "G11-U07",
+      "title_en": "Algebraic Fractions",
+      "title_ta": "இயற்கணிதப் பின்னங்கள்"
+    },
+    {
+      "id": "G11-U08",
+      "title_en": "Areas between Parallel Lines",
+      "title_ta": "இணையான கோடுகளுக்கு இடையிலான பரப்பளவுகள்"
+    },
+    {
+      "id": "G11-U09",
+      "title_en": "Percentages",
+      "title_ta": "சதவீதங்கள்"
+    },
+    {
+      "id": "G11-U10",
+      "title_en": "Share Market",
+      "title_ta": "பங்குச் சந்தை"
+    },
+    {
+      "id": "G11-U11",
+      "title_en": "Midpoint Theorem",
+      "title_ta": "நடுப்புள்ளித் தேற்றம்"
+    },
+    {
+      "id": "G11-U12",
+      "title_en": "Graphs",
+      "title_ta": "வரைபடங்கள்"
+    },
+    {
+      "id": "G11-U13",
+      "title_en": "Equations and Formulae",
+      "title_ta": "சமன்பாடுகளும் சூத்திரங்களும்"
+    },
+    {
+      "id": "G11-U14",
+      "title_en": "Equiangular Triangles",
+      "title_ta": "சமகோண முக்கோணங்கள்"
+    },
+    {
+      "id": "G11-U15",
+      "title_en": "Data Representation and Interpretation",
+      "title_ta": "தரவுப் பிரதிநிதித்துவமும் விளக்கமும்"
+    },
+    {
+      "id": "G11-U16",
+      "title_en": "Geometric Progressions",
+      "title_ta": "பெருக்குத் தொடர்கள்"
+    },
+    {
+      "id": "G11-U17",
+      "title_en": "Pythagoras Theorem",
+      "title_ta": "பைதகோரஸ் தேற்றம்"
+    },
+    {
+      "id": "G11-U18",
+      "title_en": "Trigonometry",
+      "title_ta": "முக்கோணவியல்"
+    },
+    {
+      "id": "G11-U19",
+      "title_en": "Matrices",
+      "title_ta": "அணிகள்"
+    },
+    {
+      "id": "G11-U20",
+      "title_en": "Inequalities",
+      "title_ta": "சமமின்மைகள்"
+    },
+    {
+      "id": "G11-U21",
+      "title_en": "Cyclic Quadrilaterals",
+      "title_ta": "வட்ட நாற்கரங்கள்"
+    },
+    {
+      "id": "G11-U22",
+      "title_en": "Tangents",
+      "title_ta": "தொடுகோடுகள்"
+    },
+    {
+      "id": "G11-U23",
+      "title_en": "Constructions",
+      "title_ta": "வடிவமைப்புகள்"
+    },
+    {
+      "id": "G11-U24",
+      "title_en": "Sets",
+      "title_ta": "கணங்கள்"
+    },
+    {
+      "id": "G11-U25",
+      "title_en": "Probability",
+      "title_ta": "நிகழ்தகவு"
+    }
+  ],
+  "note": "Chapter map from e-Thaksalawa Grade 10/11 course listings and Grade 11 textbook contents. This is not a theorem inventory; Tamil labels and edition/page references require textbook verification."
+}
